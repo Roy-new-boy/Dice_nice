@@ -1,0 +1,61 @@
+body {
+  background-color: darkslategray;
+}
+
+h1 {
+  color: #45C596;
+  font-family: "Pacifico", cursive;
+  font-size: 110px;
+  /* adjust based on your design */
+  color: #45C596;
+  /* your green color */
+  text-shadow: 6px 6px 0px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  margin-top: 10px;
+
+}
+
+h3 {
+  font-family: "Pacifico", cursive;
+  text-align: center;
+  line-height: 4;
+  color: antiquewhite;
+}
+
+main {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  gap: 120px;
+  text-align: center;
+  justify-content: center;
+}
+
+.player h2 {
+  font-family: "Pacifico", cursive;
+  font-size: 40px;
+  color: #45C596;
+  margin-bottom: 30px;
+}
+
+
+
+.dice span {
+  width: 30px;
+  height: 30px;
+  background-color: #F2E4C8;
+  border-radius: 50%;
+}
+
+/* Dice layouts */
+.dice-6 {
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+}
+
+.dice-4 {
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
